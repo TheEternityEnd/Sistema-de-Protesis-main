@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Variables de entorno (contienen contraseñas y claves)
+.env
+server/.env
+client/.env
+
+# Build
+dist/
+client/dist/
+build/
+
+# Datos adjuntos locales en disco
+server/datos/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Temporales
+*.tmp
+update_password.js
+*.bak

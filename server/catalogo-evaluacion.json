@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "grupos": [
+    {"id":"amputacion","titulo":["Historial de amputación","Amputation history"],"paso":2},
+    {"id":"movilidad","titulo":["Prótesis y movilidad","Prosthesis and mobility"],"paso":2},
+    {"id":"estilo","titulo":["Estilo de vida y objetivos","Lifestyle and goals"],"paso":2},
+    {"id":"diagnostico","titulo":["Diagnóstico clínico","Clinical diagnosis"],"paso":3},
+    {"id":"zona","titulo":["Miembro residual y examen físico","Residual limb and physical examination"],"paso":3},
+    {"id":"medidas","titulo":["Medidas clínicas","Clinical measurements"],"paso":4},
+    {"id":"componentes","titulo":["Componentes","Components"],"paso":4},
+    {"id":"seguimiento","titulo":["Opciones del seguimiento","Follow-up options"],"paso":0},
+    {"id":"cierre","titulo":["Materiales utilizados","Materials used"],"paso":0}
+  ],
+  "campos": [
+    {"id":"fecha_amputacion","grupo":"amputacion","tipo":"fecha","titulo":["Fecha de amputación","Amputation date"]},
+    {"id":"causa","grupo":"amputacion","tipo":"uno","titulo":["Causa de amputación","Cause of amputation"],"otro":true,
+      "opciones": [
+        ["diabetes","Diabetes / úlcera diabética","Diabetes / diabetic ulcer"],
+        ["vascular","Mala circulación / enfermedad vascular","Poor circulation / vascular disease"],
+        ["vehiculo","Accidente de vehículo","Vehicle accident"],
+        ["laboral","Accidente laboral","Work accident"],
+        ["trauma","Otro accidente / trauma","Other accident / trauma"],
+        ["infeccion","Infección","Infection"],
+        ["tumor","Cáncer / tumor","Cancer / tumor"],
+        ["congenita","Congénita","Congenital"],
+        ["quemadura","Quemaduras / congelación","Burns / frostbite"],
+        ["guerra","Mina terrestre / lesión de guerra","Landmine / war injury"]
+      ]},
+    {"id":"nivel_izquierdo","grupo":"amputacion","tipo":"uno","titulo":["Nivel de amputación izquierdo","Left amputation level"],"otro":true,
+      "opciones": [
+        ["no_aplica","No aplica","Not applicable"],
+        ["transtibial","Transtibial","Transtibial"],
+        ["rodilla","Desarticulación de rodilla","Knee disarticulation"],
+        ["transfemoral","Transfemoral","Transfemoral"],
+        ["superior","Miembro superior (especificar en notas)","Upper limb (specify in notes)"]
+      ]},
+    {"id":"nivel_derecho","grupo":"amputacion","tipo":"uno","titulo":["Nivel de amputación derecho","Right amputation level"],"otro":true,
+      "opciones": [
+        ["no_aplica","No aplica","Not applicable"],
+        ["transtibial","Transtibial","Transtibial"],
+        ["rodilla","Desarticulación de rodilla","Knee disarticulation"],
+        ["transfemoral","Transfemoral","Transfemoral"],
+        ["superior","Miembro superior (especificar en notas)","Upper limb (specify in notes)"]
+      ]},
+    {"id":"historia_quirurgica","grupo":"amputacion","tipo":"texto","titulo":["Historia quirúrgica y complicaciones","Surgical history and complications"]},
+    {"id":"precauciones","grupo":"amputacion","tipo":"texto","titulo":["Medicamentos y precauciones registradas","Recorded medications and precautions"]},
+    {"id":"uso_protesis","grupo":"movilidad","tipo":"uno","titulo":["Experiencia con prótesis","Prosthesis experience"],"otro":true,
+      "opciones": [
+        ["nunca","Nunca ha utilizado prótesis","Has never used a prosthesis"],
+        ["actual","Utiliza prótesis actualmente","Currently uses a prosthesis"],
+        ["anterior","Utilizó una prótesis anteriormente","Previously used a prosthesis"],
+        ["ambas","Prótesis actual y anteriores","Current and previous prostheses"]
+      ]},
+    {"id":"ayudas","grupo":"movilidad","tipo":"varios","titulo":["Ayudas de movilidad","Mobility aids"],"otro":true,"exclusivos":["ninguna"],
+      "opciones": [
+        ["ninguna","Ninguna ayuda","No mobility aid"],
+        ["andador","Andador","Walker"],
+        ["muletas","Muletas","Crutches"],
+        ["baston","Bastón","Cane"],
+        ["silla","Silla de ruedas","Wheelchair"]
+      ]},
+    {"id":"movilidad_notas","grupo":"movilidad","tipo":"texto","titulo":["Experiencia y movilidad actual","Experience and current mobility"]},
+    {"id":"ocupacion","grupo":"estilo","tipo":"varios","titulo":["Trabajo, escuela y actividades","Work, school and activities"],"otro":true,
+      "opciones": [
+        ["trabajo","Trabajo","Work"],
+        ["estudio","Estudio","Study"],
+        ["hogar","Actividades del hogar","Household activities"],
+        ["retiro","Jubilación","Retirement"]
+      ]},
+    {"id":"entorno","grupo":"estilo","tipo":"varios","titulo":["Entorno del hogar y desplazamientos","Home environment and routes"],"otro":true,
+      "opciones": [
+        ["escaleras","Escaleras","Stairs"],
+        ["irregular","Terreno irregular","Uneven ground"],
+        ["largas","Distancias largas","Long distances"]
+      ]},
+    {"id":"transporte","grupo":"estilo","tipo":"varios","titulo":["Transporte habitual","Usual transport"],"otro":true,
+      "opciones": [
+        ["pie","A pie","On foot"],
+        ["autobus","Autobús","Bus"],
+        ["auto","Automóvil","Car"],
+        ["taxi","Taxi","Taxi"]
+      ]},
+    {"id":"objetivos","grupo":"estilo","tipo":"varios","titulo":["Objetivos expresados por el paciente","Goals expressed by the patient"],"otro":true,
+      "opciones": [
+        ["caminar","Caminar con mayor comodidad","Walk more comfortably"],
+        ["diarias","Realizar actividades diarias","Perform daily activities"],
+        ["trabajo","Volver al trabajo o estudio","Return to work or study"],
+        ["recreacion","Actividades recreativas","Recreational activities"]
+      ]},
+    {"id":"estilo_notas","grupo":"estilo","tipo":"texto","titulo":["Notas de estilo de vida y objetivos","Lifestyle and goals notes"]},
+    {"id":"diagnosticos","grupo":"diagnostico","tipo":"varios","titulo":["Diagnóstico documentado: seleccionar lo registrado","Documented diagnosis: select what was recorded"],"otro":true,
+      "opciones": [
+  ["inferior", "Amputación de miembro inferior", "Lower-limb amputation"],
+  ["superior", "Amputación de miembro superior", "Upper-limb amputation"],
+  ["congenita", "Deficiencia congénita", "Congenital limb deficiency"],
+  ["artrosis_rodilla", "Artrosis de rodilla", "Knee osteoarthritis"],
+  ["artrosis_cadera", "Artrosis de cadera", "Hip osteoarthritis"],
+  ["artritis_reumatoide", "Artritis reumatoide", "Rheumatoid arthritis"]
+      ]},
+    {"id":"diagnostico_detalle","grupo":"diagnostico","tipo":"texto","titulo":["Detalle del diagnóstico clínico","Clinical diagnosis details"],"legacy":["diagnostico","diagnostico_clinico"]},
+    {"id":"hallazgos","grupo":"zona","tipo":"varios","titulo":["Hallazgos del examen físico","Physical examination findings"],"otro":true,
+      "opciones": [
+        ["cicatrizado","Miembro completamente cicatrizado","Fully healed residual limb"],
+        ["herida","Herida abierta presente","Open wound present"],
+        ["drenaje","Drenaje o infección","Drainage or infection"],
+        ["hinchazon","Hinchazón o cambio de forma","Swelling or shape change"],
+        ["dolor","Dolor en el miembro residual","Residual-limb pain"],
+        ["cicatriz","Cicatriz sensible o adherida","Sensitive or adherent scar"],
+        ["movimiento","Movimiento completo de cadera y rodilla","Full hip and knee movement"],
+        ["contractura","Posible contractura","Possible contracture"],
+        ["fuerza","Fuerza adecuada","Adequate strength"],
+        ["circulacion","Problema de circulación","Circulation problem"]
+      ]},
+    {"id":"zona_detalle","grupo":"zona","tipo":"texto","titulo":["Descripción y notas del examen físico","Description and physical examination notes"],"legacy":["zona_afectada_directa","descripcion_detallada"]},
+    {"id":"circunferencia_distal","grupo":"medidas","tipo":"numero","titulo":["Circunferencia distal del miembro","Distal limb circumference"],"unidades":["mm","cm","pulgadas"],"unidad":"mm"},
+    {"id":"mtp_piso","grupo":"medidas","tipo":"numero","titulo":["MTP al piso","MTP to floor"],"unidades":["mm","cm","pulgadas"],"unidad":"pulgadas"},
+    {"id":"longitud_residual","grupo":"medidas","tipo":"numero","titulo":["Longitud del miembro residual","Residual limb length"],"unidades":["mm","cm","pulgadas"],"unidad":"pulgadas"},
+    {"id":"estatura","grupo":"medidas","tipo":"numero","titulo":["Estatura","Height"],"unidades":["cm","m"],"unidad":"cm"},
+    {"id":"peso","grupo":"medidas","tipo":"numero","titulo":["Peso","Weight"],"unidades":["kg","lb"],"unidad":"kg"},
+    {"id":"medidas_notas","grupo":"medidas","tipo":"texto","titulo":["Otras medidas y observaciones","Other measurements and notes"],"legacy":["medidas"]},
+    {"id":"tipo_liner","grupo":"componentes","tipo":"uno","titulo":["Tipo de liner / forro","Liner type"],"otro":true,
+      "opciones": [
+        ["cojin","Forro de cojín","Cushion liner"],
+        ["cierre","Revestimiento con cierre","Locking liner"],
+        ["sellado","Revestimiento sellado","Seal-in liner"],
+        ["no_aplica","No aplica","Not applicable"]
+      ]},
+    {"id":"marca_liner","grupo":"componentes","tipo":"uno","titulo":["Marca registrada del liner","Recorded liner brand"],"otro":true,
+      "opciones": [
+        ["alps","ALPS","ALPS"]
+      ]},
+    {"id":"talla_liner","grupo":"componentes","tipo":"uno","titulo":["Talla nominal del liner","Nominal liner size"],"otro":true,
+      "opciones": [
+        ["15","15","15"],
+        ["16","16","16"],
+        ["17","17","17"],
+        ["18","18","18"],
+        ["19","19","19"],
+        ["20","20","20"],
+        ["21","21","21"],
+        ["22","22","22"],
+        ["23","23","23"],
+        ["24","24","24"],
+        ["25","25","25"],
+        ["26","26","26"],
+        ["27","27","27"],
+        ["28","28","28"],
+        ["29","29","29"],
+        ["30","30","30"],
+        ["31","31","31"],
+        ["32","32","32"],
+        ["33","33","33"],
+        ["34","34","34"],
+        ["35","35","35"],
+        ["36","36","36"],
+        ["37","37","37"],
+        ["38","38","38"]
+      ]},
+    {"id":"tipo_pie","grupo":"componentes","tipo":"uno","titulo":["Tipo / modelo de pie","Foot type / model"],"otro":true,
+      "opciones": [
+        ["sach","SACH","SACH"],
+        ["no_aplica","No aplica","Not applicable"]
+      ]},
+    {"id":"talla_pie","grupo":"componentes","tipo":"numero","titulo":["Talla del pie","Foot size"],"unidades":["cm"],"unidad":"cm"},
+    {"id":"componentes_notas","grupo":"componentes","tipo":"texto","titulo":["Especificaciones de componentes","Component specifications"]},
+    {"id":"motivos","grupo":"seguimiento","tipo":"varios","titulo":["Motivo del seguimiento","Reason for follow-up"],"otro":true,
+      "opciones": [
+        ["control","Control de evolución","Progress review"],
+        ["encaje","Cambio de encaje por volumen o peso","Socket change due to volume or weight"],
+        ["ajuste","Ajuste de prótesis","Prosthesis adjustment"],
+        ["reparacion","Reparación","Repair"],
+        ["reemplazo","Reemplazo","Replacement"]
+      ]},
+    {"id":"acciones","grupo":"seguimiento","tipo":"varios","titulo":["Acciones registradas","Recorded actions"],"otro":true,
+      "opciones": [
+        ["socket","Ajuste de socket / encaje","Socket adjustment"],
+        ["alineacion","Alineación","Alignment"],
+        ["fisioterapia","Fisioterapia registrada","Recorded physiotherapy"],
+        ["revision","Revisión","Review"]
+      ]},
+    {"id":"materiales_usados","grupo":"cierre","tipo":"varios","titulo":["Materiales utilizados","Materials used"],"otro":true,
+      "opciones": [
+        ["carbono","Fibra de carbono","Carbon fiber"],
+        ["resina","Resina","Resin"],
+        ["vidrio","Fibra de vidrio","Fiberglass"]
+      ]}
+  ]
+}
